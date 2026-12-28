@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+  }
+  
+  body {
+    background: #eef2f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+  
+  .event-card {
+    width: 460px;
+    background: #fff;
+    border-radius: 28px;
+    padding: 30px;
+    box-shadow: 0 15px 35px rgba(0,0,0,.08);
+  }
+  
+  .badge {
+    display: inline-block;
+    background: #ffe8e8;
+    color: #e53935;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+  }
+  
+  h2 {
+    font-size: 44px;
+    font-weight: 800;
+    color: #0f172a;
+    line-height: 1.2;
+    margin-bottom: 20px;
+  }
+  
+  .meta {
+    color: #64748b;
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 25px;
+  }
+  
+  .desc {
+    color: #5b6472;
+    font-size: 22px;
+    line-height: 1.6;
+    margin-bottom: 35px;
+  }
+  
+  .btn-register {
+    width: 100%;
+    padding: 22px;
+    border: none;
+    border-radius: 18px;
+    background: #e53935;
+    color: #fff;
+    font-size: 26px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+  }
+  
+  .btn-register:hover {
+    background: #cf2f2f;
+  }
+  
